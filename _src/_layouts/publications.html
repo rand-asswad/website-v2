@@ -25,8 +25,10 @@ layout: base
             <p>{{ pub.authors | join: ", " }}</p>
             <p>{{ pub.publisher }} · {{ pub.date }}</p>
             {%- if pub.doi %}
-            <p><a href="https://doi.org/{{ pub.doi }}">doi:{{ pub.doi }}</a></p>
-        {%- endif %}
+            <p><a href="https://doi.org/{{ pub.doi }}">doi: {{ pub.doi }}</a></p>
+            {%- elsif pub.hal -%}
+            <p><a href="https://hal.science/{{ pub.hal }}">HAL: {{ pub.hal }}</a></p>
+            {%- endif %}
         </li>
         {%- endfor %}
     </ul>

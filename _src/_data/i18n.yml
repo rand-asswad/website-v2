@@ -10,6 +10,7 @@ en:
     journal: Journal
     conference: Conference
     preprint: Preprint
+    thesis: Thesis
   skip_to_content: Skip to content
   nav_label: Main navigation
   lang_label: Language
@@ -25,6 +26,7 @@ fr:
     journal: Journal
     conference: Conférence
     preprint: Preprint
+    thesis: Thèse
   skip_to_content: Aller au contenu
   nav_label: Navigation principale
   lang_label: Langue
