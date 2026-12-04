@@ -1,5 +1,5 @@
 # site variables
-url:          "https://rand-asswad.xyz/website_v2"
+url:          "https://rand-asswad.xyz"
 baseurl:      ""
 source:       ./_src
 destination:  ./_site
