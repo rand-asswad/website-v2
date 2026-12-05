@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: bio
 ref: home
 title: Bio
 nav_title: Bio
@@ -7,16 +7,9 @@ nav_order: 1
 permalink: /fr/
 ---
 
-Salut ! Je suis Rand, un jeune chercheur et enseignant à 
-[Grenoble INP](https://www.grenoble-inp.fr) en France.
+Salut ! Je suis Rand, un jeune chercheur à [GIPSA-lab](https://www.gipsa-lab.grenoble-inp.fr/)
+et enseignant à [Ense3](https://ense3.grenoble-inp.fr), Grenoble INP en France.
 Je suis spécialisé en théorie de contrôle, optimisation et modélisation.
-
-<!--
-Ma recherche porte principalement sur l'optimisation et le contrôle des systèmes
-microbiens synthétiques dans des bioréacteurs continus.
-Cela implique la modélisation biologique, la conception d'observateurs
-et des contrôles en boucle fermée pour des systèmes nonlinéaires.
--->
 
 Ma recherche porte sur la conception d'observateurs et des stratégies de
 contrôle en boucle fermée pour des systèmes nonlinéaires liés aux applications
@@ -32,12 +25,6 @@ intéressants en matière d'estimation, de commande et d'optimisation.
 Au-delà des questions mathématiques, j'apprécie particulièrement de travailler
 sur des problèmes qui peuvent trouver des applications concrètes en
 biotechnologie.
-
-## Mes intérêts de recherche
-
-- Le filtrage de Kalman et les observateurs nonlinéaires
-- L'optimisation nonlinéaire et les stratégies de contrôle optimal
-- La commande prédictive et l'estimation à horizon glissant
 
 ## Mes intérêts généraux
 

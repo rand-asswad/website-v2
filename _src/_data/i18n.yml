@@ -11,6 +11,7 @@ en:
     conference: Conference
     preprint: Preprint
     thesis: Thesis
+  bio_timeline: Bio
   skip_to_content: Skip to content
   nav_label: Main navigation
   lang_label: Language
@@ -27,6 +28,7 @@ fr:
     conference: Conférence
     preprint: Preprint
     thesis: Thèse
+  bio_timeline: Parcours
   skip_to_content: Aller au contenu
   nav_label: Navigation principale
   lang_label: Langue

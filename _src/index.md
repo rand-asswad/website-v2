@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: bio 
 ref: home
 title: Bio
 nav_title: Bio
@@ -7,8 +7,9 @@ nav_order: 1
 permalink: /
 ---
 
-Hi there! I'm Rand, a junior researcher and teaching assistant at
-[Grenoble INP](https://www.grenoble-inp.fr/en), France.
+Hi there! I'm Rand, a researcher at [GIPSA-lab](https://www.gipsa-lab.grenoble-inp.fr/en/)
+and a teaching assistant at [Ense3](https://ense3.grenoble-inp.fr/en),
+Grenoble INP, France.
 I specialize in control theory, optimization, and mathematical modeling. 
 
 My research focuses on the design of observers and feedback control strategies
@@ -23,12 +24,6 @@ These challenges make them a fascinating playground for estimation,
 optimization, and control methods. Beyond the mathematical questions,
 I find it rewarding to work on problems with potential applications
 in biotechnology.
-
-## Research interests
-
-- Kalman filtering and nonlinear observers
-- Nonlinear optimization and optimal control strategies
-- Receding horizon control and moving horizon estimation
 
 ## General interests
 

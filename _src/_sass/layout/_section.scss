@@ -29,3 +29,24 @@
     grid-template-columns: repeat(var(--columns, 3), minmax(0, 1fr));
   }
 }
+
+// Biography: main content + chronological bio.
+.bio {
+  display: grid;
+  align-items: start;
+  gap: $space * 3 $space * 4;
+
+  > * {
+    min-width: 0;
+  }
+
+  .page-content,
+  .bio-timeline {
+    max-width: $text-max-width;
+  }
+
+  @container (min-width: #{$bio-columns-breakpoint}) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    max-width: calc(108ch + #{$space * 4});
+  }
+}

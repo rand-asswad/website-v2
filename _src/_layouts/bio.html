@@ -1,0 +1,27 @@
+---
+layout: base
+---
+{%- assign ui = site.data.i18n[page.lang] -%}
+
+<article class="page page--columns bio">
+  <h1 class="sr-only">{{ page.title }}</h1>
+
+  <div class="page-content">
+    {{ content }}
+  </div>
+
+  <section class="column bio-timeline" aria-labelledby="bio-timeline-title">
+
+    <h2 id="bio-timeline-title">{{ ui.bio_timeline }}</h2>
+
+    <dl class="entries">
+      {%- for entry in site.data.bio %}
+      <div class="entries__item">
+        <dt>{{ entry.date | escape }}</dt>
+        <dd>{{ entry.description[page.lang] | escape }}</dd>
+      </div>
+      {%- endfor %}
+    </dl>
+
+  </section>
+</article>
