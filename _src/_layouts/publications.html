@@ -19,18 +19,53 @@ layout: base
     </fieldset>
 
     <ul class="publications__list">
-        {%- for pub in publications %}
-        <li class="publication" data-type="{{ pub.type }}">
-            <p class="publication__title">{{ pub.title }}</p>
-            <p>{{ pub.authors | join: ", " }}</p>
-            <p>{{ pub.publisher }} · {{ pub.date }}</p>
-            {%- if pub.doi %}
-            <p><a href="https://doi.org/{{ pub.doi }}">doi: {{ pub.doi }}</a></p>
-            {%- elsif pub.hal -%}
-            <p><a href="https://hal.science/{{ pub.hal }}">HAL: {{ pub.hal }}</a></p>
-            {%- endif %}
-        </li>
-        {%- endfor %}
+      {%- for pub in publications %}
+      <li class="publication" data-type="{{ pub.type }}">
+
+        <p class="publication__title">
+          {{- pub.title | escape -}}
+        </p>
+
+        <div class="publication__authors">
+          {{ pub.authors | join: ", " | markdownify }}
+        </div>
+
+        <p class="publication__meta">
+          <em>{{ pub.publisher | escape }}</em> · {{ pub.date }}
+        </p>
+
+        {%- if pub.doi or pub.hal or pub.arxiv or pub.pdf or pub.github or pub.gitlab %}
+        <ul class="publication__links">
+
+          {%- if pub.doi %}
+          <li><a href="https://doi.org/{{ pub.doi }}">[DOI]</a></li>
+          {%- endif %}
+
+          {%- if pub.hal %}
+          <li><a href="https://hal.science/{{ pub.hal }}">[HAL]</a></li>
+          {%- endif %}
+
+          {%- if pub.arxiv %}
+          <li><a href="https://arxiv.org/abs/{{ pub.arxiv }}">[arXiv]</a></li>
+          {%- endif %}
+
+          {%- if pub.pdf %}
+          <li><a href="{{ pub.pdf | escape }}">[PDF]</a></li>
+          {%- endif %}
+
+          {%- if pub.github %}
+          <li><a href="{{ pub.github | escape }}">[GitHub]</a></li>
+          {%- endif %}
+
+          {%- if pub.gitlab %}
+          <li><a href="{{ pub.gitlab | escape }}">[GitLab]</a></li>
+          {%- endif %}
+
+        </ul>
+        {%- endif %}
+
+      </li>
+      {%- endfor %}
     </ul>
   </div>
 </article>

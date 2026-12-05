@@ -52,6 +52,18 @@
   &__title {
     font-weight: 700;
   }
+
+  &__meta {
+    color: theme-var($theme-secondary);
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 1.5ch;
+    padding: 0;
+    list-style: none;
+  }
 }
 
 // Grey out (never hide) everything that is not the selected type
