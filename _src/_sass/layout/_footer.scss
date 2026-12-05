@@ -3,11 +3,29 @@
 .site-footer {
   grid-area: footer;
 
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: $space * .5 $space * 2;
+
   padding-block: $space * 2;
   padding-inline: $space * 3;
 
   font-size: .875em;
   color: theme-var($theme-secondary);
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
 
   @include respond-below($md) {
     padding-inline: $space * 1.5;

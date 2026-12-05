@@ -1,3 +1,11 @@
+{%- assign ui = site.data.i18n[page.lang] -%}
+
 <footer class="site-footer">
   <p>© {{ site.time | date: "%Y" }} {{ site.title }}</p>
+
+  <p class="site-footer__info">
+    {{ ui.footer_cookies }}
+    {{ ui.footer_hosting }}
+    <a href="{{ site.source_url }}">[{{ ui.footer_source }}]</a>
+  </p>
 </footer>

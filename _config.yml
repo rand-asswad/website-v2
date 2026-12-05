@@ -4,6 +4,8 @@ baseurl:      ""
 source:       ./_src
 destination:  ./_site
 
+source_url: https://github.com/rand-asswad/website-v2
+
 # meta
 # (per-language descriptions live in _src/_data/i18n.yml)
 title: Rand Asswad
