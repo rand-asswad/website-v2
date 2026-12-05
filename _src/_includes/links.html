@@ -1,0 +1,13 @@
+{%- if site.data.links.size > 0 %}
+<ul class="profile-links">
+  {%- for link in site.data.links %}
+  <li>
+    {%- if link.url %}
+    <a href="{{ link.url }}" rel="me noopener">{{ link.label | escape }}</a>
+    {%- else %}
+    {{ link.label | escape }}
+    {%- endif %}
+  </li>
+  {%- endfor %}
+</ul>
+{%- endif %}

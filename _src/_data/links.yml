@@ -1,9 +1,15 @@
-# Shown in the footer. Empty the list to hide it.
+# Profiles and contact information
+
+- label: "rand.asswad [at] grenoble-inp.fr"
+
 - label: Google Scholar
   url: https://scholar.google.com/citations?user=CCI1rqMAAAAJ&hl=en&oi=ao
+
 - label: ORCID
   url: https://orcid.org/0009-0003-8053-2815
+
 - label: GitHub
   url: https://github.com/rand-asswad
+
 - label: LinkedIn
   url: https://www.linkedin.com/in/asswadrand 

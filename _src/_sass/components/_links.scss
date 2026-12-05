@@ -1,0 +1,26 @@
+@use '../abstract' as *;
+
+.profile-links {
+  margin-block-start: $space * 1.5;
+  padding: 0;
+  list-style: none;
+
+  font-size: .875em;
+  font-weight: 400;
+  color: theme-var($theme-secondary);
+
+  overflow-wrap: anywhere;
+
+  > li {
+    padding-block: $space * .25;
+  }
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+      text-decoration-color: currentColor;
+    }
+  }
+}
