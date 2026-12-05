@@ -37,6 +37,7 @@ defaults:
 # jekyll plugins
 plugins:
   - jekyll-minifier
+  - jekyll-target-blank
 
 # minifier settings
 jekyll-minifier:
