@@ -5,35 +5,50 @@
     en: Obtained my scientific baccalaureate in Damascus, Syria.
     fr: Obtention de mon baccalauréat scientifique à Damas, en Syrie.
 
-- date: "2014"
+- date: "2014-01"
+  description:
+    en: Arrived in France
+    fr: Arrivée en France
+
+- date: "2014-09"
   description:
     en: Started engineering school at INSA Rouen Normandie.
-    fr: Entrée à l'INSA Rouen Normandie.
+    fr: Entrée à INSA Rouen Normandie.
 
 - date: "2020"
   description:
-    en: Obtained my master's degree in computer science.
-    fr: Obtention de mon master en informatique.
+    en: Completed coursework for my INSA engineering degree and obtained my Master's degree in computer science from Université de Rouen Normandie
+    fr: Validation du cursus ingénieur INSA et obtention d'un Master en informatique.
+
+- date: "2020-11"
+  description:
+    en: Started 8-months research internship at L2S, Centralesupelec.
+    fr: Début de stage de recherche de 8 mois à L2S, Centralesupelec.
 
 - date: "2021"
   description:
     en: Graduated in applied mathematics from INSA Rouen Normandie.
-    fr: Obtention de mon diplôme d'ingénieur en mathématiques appliquées à l'INSA Rouen Normandie.
+    fr: Obtention de mon diplôme d'ingénieur en mathématiques appliquées à INSA Rouen Normandie.
 
-- date: "2022"
+- date: "2022-10"
   description:
     en: Started my PhD in applied mathematics at Inria in Grenoble.
-    fr: Début de ma thèse en mathématiques appliquées à Inria Grenoble.
+    fr: Début de thèse en mathématiques appliquées à Inria Grenoble.
 
-- date: "2024"
+- date: "2024-09"
   description:
-    en: Research stay at Leibniz Universität Hannover, Germany.
-    fr: Séjour de recherche à la Leibniz Universität Hannover, en Allemagne.
+    en: 3-months research stay at IRT, Leibniz Universität Hannover, Germany.
+    fr: Séjour de recherche de 3 mois à l'institut d'automatique IRT, Leibniz Universität Hannover, en Allemagne.
 
-- date: "2026-06"
+- date: "2025-09"
+  description:
+    en: Started ATER position at the faculty of economy of Université Grenoble Alpes.
+    fr: Début du contrat ATER à la Faculté d'Economie de Grenoble.
+
+- date: "2026-06-19"
   description:
     en: Defended my PhD thesis.
-    fr: Soutenance de ma thèse.
+    fr: Soutenance de ma thèse de doctorat.
 
 - date: "2026-09"
   description:
