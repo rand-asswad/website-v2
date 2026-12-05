@@ -17,14 +17,30 @@ layout: base
       {{ column.text | markdownify }}
       {%- endif %}
       {%- if column.entries %}
-      <dl class="entries">
+      <dl class="entries entries--cv">
         {%- for entry in column.entries %}
         <div class="entries__item">
-          <dt>{{ entry.period }}</dt>
-          <dd>
-            {%- if entry.url %}<a href="{{ entry.url }}">{{ entry.title }}</a>{% else %}{{ entry.title }}{% endif %}
-            {%- if entry.place %}<br>{{ entry.place }}{% endif -%}
+          <dt class="entries__heading">
+            <span class="entries__period">
+              {{- entry.period | strip | escape -}}
+            </span>
+
+            <span class="entries__title">
+              {%- if entry.url %}
+              <a href="{{ entry.url | escape }}">
+                {{- entry.title | strip | escape -}}
+              </a>
+              {%- else %}
+              {{- entry.title | strip | escape -}}
+              {%- endif %}
+            </span>
+          </dt>
+
+          {%- if entry.place %}
+          <dd class="entries__place">
+            {{- entry.place | strip | escape -}}
           </dd>
+          {%- endif %}
         </div>
         {%- endfor %}
       </dl>

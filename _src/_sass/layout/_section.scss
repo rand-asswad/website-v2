@@ -4,6 +4,7 @@
 .site-main {
   grid-area: main;
   min-width: 0;
+  container-name: site-main;
   container-type: inline-size;
   padding-block: $space * 4;
   padding-inline: $space * 3;
@@ -40,13 +41,18 @@
     min-width: 0;
   }
 
-  .page-content,
-  .bio-timeline {
+  .page-content {
     max-width: $text-max-width;
   }
 
+  .bio-timeline {
+    max-width: $timeline-max-width;
+  }
+
   @container (min-width: #{$bio-columns-breakpoint}) {
-    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
-    max-width: calc(108ch + #{$space * 4});
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    max-width: calc(
+      #{$text-max-width} + #{$timeline-max-width} + #{$space * 4}
+    );
   }
 }

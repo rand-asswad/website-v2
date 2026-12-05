@@ -10,3 +10,77 @@
     margin-inline-start: 0;
   }
 }
+
+// Chronological biography.
+.bio-timeline {
+  dt {
+    font-weight: 700;
+  }
+
+  .entries__item + .entries__item {
+    margin-block-start: $space;
+  }
+}
+
+// CV entries.
+.entries--cv {
+  container-name: cv-entries;
+  container-type: inline-size;
+
+  .entries__heading {
+    display: grid;
+    gap: 0 .6ch;
+  }
+
+  .entries__period {
+    color: theme-var($theme-secondary);
+  }
+
+  .entries__title {
+    min-width: 0;
+    font-weight: 700;
+  }
+
+  // Dotted leaders only in single-column layout,
+  // provided there is enough room for the title.
+  @container site-main (width < #{$columns-breakpoint}) {
+    @container cv-entries (min-width: 60ch) {
+      .entries__heading {
+        grid-template-columns:
+          max-content
+          minmax(2ch, 1fr)
+          minmax(0, max-content);
+
+        align-items: start;
+
+        &::after {
+          content: "";
+          grid-column: 2;
+          grid-row: 1;
+          margin-block-start: 1em;
+
+          height: 3px;
+          background-image: radial-gradient(
+            circle,
+            theme-var($theme-secondary) 0.85px,
+            transparent 0.95px
+          );
+          background-size: 6.5px 3px;
+          background-repeat: repeat-x;
+        }
+      }
+
+      .entries__period {
+        grid-column: 1;
+        grid-row: 1;
+        white-space: nowrap;
+      }
+
+      .entries__title {
+        grid-column: 3;
+        grid-row: 1;
+        text-align: end;
+      }
+    }
+  }
+}

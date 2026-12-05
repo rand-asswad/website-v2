@@ -6,7 +6,7 @@
   position: sticky;
   inset-block-start: 0;
   padding-block: $space * 2;
-  padding-inline: $space * 3;
+  padding-inline: $space * 3 $space * 2;
 
   @include respond-below($md) {
     position: static;
@@ -24,9 +24,11 @@
   overflow-wrap: anywhere;
   text-transform: lowercase;
   letter-spacing: 0.2em;
+  max-inline-size: 10ch;
 
   // keep clear of the language switch on narrow screens
   @include respond-below($md) {
     padding-inline-end: $space * 6;
+    max-inline-size: none;
   }
 }

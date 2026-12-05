@@ -16,10 +16,11 @@ $md: 1000px;
 $lg: 1400px;
 
 // Layout
-$sidebar-width:     clamp(12rem, 25vw, 22rem);
-$text-max-width:    72ch;   // single column pages
-$columns-breakpoint: 64rem; // content width from which columns sit side by side
-$bio-columns-breakpoint: 56rem; // same, specific to bio (home) page
+$sidebar-width:             clamp(12rem, 26vw, 26rem);
+$text-max-width:            84ch;  // single column pages
+$timeline-max-width:        56ch;
+$columns-breakpoint:        64rem; // content width from which columns sit side by side
+$bio-columns-breakpoint:    60rem; // same, specific to bio (home) page
 
 // Theme
 
