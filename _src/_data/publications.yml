@@ -4,7 +4,7 @@
   date: 2026-11-09
   github: https://github.com/rand-asswad/fluomark
   authors:
-    - "**Rand Asswad**"
+    - "Rand Asswad"
     - Gildas Besançon
 
 - title: Optimization and control of synthetic microbial consortium dynamics in bioreactors
@@ -12,9 +12,10 @@
   publisher: PhD thesis
   date: 2026-06-19
   hal: tel-05894391
+  pdf: https://theses.hal.science/tel-05894391v1/document
   gitlab: https://gitlab.inria.fr/rasswad/chemostat
   authors:
-    - "**Rand Asswad**"
+    - "Rand Asswad"
 
 - title: Optimal Control of Vitamin-Mediated Algal-Bacterial Co-Cultures under Optogenetic Regulation
   type: journal
@@ -22,9 +23,10 @@
   date: 2026-01-30
   doi: 10.1016/j.automatica.2026.112997
   hal: hal-05604880
+  pdf: https://inria.hal.science/hal-05604880v1/document
   gitlab: https://gitlab.inria.fr/rasswad/absysoc
   authors:
-    - "**Rand Asswad**"
+    - "Rand Asswad"
     - Walid Djema
     - Olivier Bernard
     - Jean-Luc Gouzé
@@ -36,9 +38,10 @@
   date: 2025-12
   doi: 10.1109/CDC57313.2025.11312718
   hal: hal-05229706
+  pdf: https://inria.hal.science/hal-05229706v2/document
   gitlab: https://gitlab.inria.fr/rasswad/chemostat
   authors:
-    - "**Rand Asswad**"
+    - "Rand Asswad"
     - Jean-Luc Gouzé
     - Eugenio Cinquemani
 
@@ -48,9 +51,10 @@
   date: 2024-12
   doi: 10.1109/CDC56724.2024.10886300
   hal: hal-04727571
+  pdf: https://inria.hal.science/hal-04727571v1/document
   gitlab: https://gitlab.inria.fr/rasswad/absysoc
   authors:
-    - "**Rand Asswad**"
+    - "Rand Asswad"
     - Walid Djema
     - Olivier Bernard
     - Jean-Luc Gouzé
@@ -62,9 +66,10 @@
   date: 2024-06
   doi: 10.23919/ECC64448.2024.10591076
   hal: hal-04556535
+  pdf: https://hal.science/hal-04556535v1/document
   gitlab: https://gitlab.inria.fr/rasswad/chemostat
   authors:
-    - "**Rand Asswad**"
+    - "Rand Asswad"
     - Eugenio Cinquemani
     - Jean-Luc Gouzé
 
@@ -74,6 +79,7 @@
   date: 2021-07
   doi: 10.1007/978-3-030-80209-7_7
   hal: hal-03160486
+  pdf: https://hal.science/hal-03160486v1/document
   abstract: |
     The reconstruction mechanisms built by the human auditory system during
     sound reconstruction are still a matter of debate.
@@ -85,7 +91,7 @@
     Numerical experiments on a library of speech recordings are provided,
     showing the good reconstruction properties of the algorithm.
   authors:
-    - "**Rand Asswad**"
+    - "Rand Asswad"
     - Ugo Boscain
     - Giuseppina Turco
     - Dario Prandi

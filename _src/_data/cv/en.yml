@@ -14,7 +14,7 @@ columns:
         place: Microcosme Team, Inria, Université Grenoble Alpes, France
       - period: 09/2024 – 11/2024
         title: Visiting researcher
-        place: Leibniz Universität Hannover, DAAD, Germany
+        place: IRT, Leibniz Universität Hannover, DAAD, Germany
       - period: 11/2020 – 06/2021
         title: Research intern
         place: L2S, CentraleSupélec, CNRS, France
@@ -25,13 +25,13 @@ columns:
   - title: Teaching experience
     entries:
       - period: 09/2026 – present
-        title: Teaching assistant (ATER, 192 hours)
+        title: Teaching fellow (192 hours)
         place: Ense3, Grenoble INP, France
       - period: 09/2025 – 08/2026
-        title: Teaching assistant (ATER, 192 hours)
+        title: Teaching fellow (192 hours)
         place: Faculté d'Économie de Grenoble, Université Grenoble Alpes, France
       - period: 09/2022 – 01/2024
-        title: Teaching assistant (vacataire, <60 hours)
+        title: Teaching assistant (<60 hours)
         place: Département Licence Sciences et Technologies, Université Grenoble Alpes, France
 
   - title: Education

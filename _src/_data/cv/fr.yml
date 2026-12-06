@@ -2,14 +2,14 @@ columns:
   - title: Expérience de recherche
     entries:
       - period: 09/2026 – 08/2027
-        title: Attaché temporaire d'enseignement et de recherche (ATER) 
+        title: ATER
         place: GIPSA-lab, Grenoble INP, France
       - period: 10/2022 – 08/2026
         title: Doctorant 
         place: Équipe Microcosme, Inria, Université Grenoble Alpes, France
       - period: 09/2024 – 11/2024
         title: Séjour de recherche
-        place: Leibniz Universität Hannover, DAAD, Allemagne 
+        place: IRT, Leibniz Universität Hannover, DAAD, Allemagne 
       - period: 11/2020 – 06/2021
         title: Stagiaire de recherche 
         place: L2S, CentraleSupélec, CNRS, France
@@ -20,13 +20,13 @@ columns:
   - title: Expérience d'enseignement
     entries:
       - period: 09/2026 – 08/2027 
-        title: Attaché temporaire d'enseignement et de recherche (ATER) 
+        title: ATER (192 heures)
         place: Ense3, Grenoble INP, France
       - period: 09/2025 – 08/2026
-        title: Attaché temporaire d'enseignement et de recherche (ATER) 
+        title: ATER (192 heures)
         place: Faculté d'Économie de Grenoble, Université Grenoble Alpes, France
       - period: 09/2022 – 01/2024
-        title: Vacataire (<60 hours)
+        title: Vacataire (<60 heures)
         place: Département Licence Sciences et Technologies (DLST), Université Grenoble Alpes, France
 
   - title: Formation
@@ -35,13 +35,13 @@ columns:
         title: Doctorat en mathématiques appliquées
         place: MSTII, Université Grenoble Alpes, France
       - period: 11/2024 – 12/2025
-        title: Parcours Enseignement dans le Supérieur (ES)
+        title: Parcours Enseignement dans le Supérieur
         place: Université Grenoble Alpes, France
       - period: 09/2014 – 08/2021
         title: Diplôme d'ingénieur en mathématiques appliquées
         place: INSA Rouen Normandie, France
       - period: 09/2019 – 08/2020
-        title: Master en informatique théorique et applications 
+        title: Master en informatique
         place: Université Rouen Normandie, France
       - period: 06/2013
         title: Baccalauréat Scientifique Syrien
