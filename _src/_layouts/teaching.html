@@ -1,0 +1,51 @@
+---
+layout: page
+---
+{%- assign lang = page.lang | default: site.default_lang -%}
+{%- assign teaching = site.data.teaching -%}
+{{ content }}
+{%- for section in teaching.sections %}
+<section class="teaching-period" aria-labelledby="teaching-period-{{ forloop.index }}">
+  <h2 class="teaching-period__heading" id="teaching-period-{{ forloop.index }}">
+    <span>{{ section.title[lang] | escape }}</span>
+    <span class="teaching-period__year">{{ section.year | escape }}</span>
+  </h2>
+  <p>{{ section.institution[lang] | escape }}</p>
+  {%- if section.discipline %}
+  <p class="teaching-period__meta">{{ section.discipline[lang] | escape }}</p>
+  {%- endif %}
+  {%- if section.note %}
+  <p class="teaching-period__note">{{ section.note[lang] | escape }}</p>
+  {%- endif %}
+  <div class="teaching-courses">
+    {%- for course in section.courses %}
+    {%- assign total = 0 %}
+    {%- for part in course.hours %}
+      {%- assign total = total | plus: part.hours %}
+    {%- endfor %}
+    <section class="teaching-course">
+      <h3 class="teaching-course__heading">
+        <span>{{ course.title[lang] | escape }}</span>
+        <span class="teaching-course__hours">{{ total }} h</span>
+      </h3>
+      <p class="teaching-course__meta">
+        {{- course.level[lang] | escape -}}
+        {%- if course.language == 'en' %} · {{ teaching.labels.taught_in_english[lang] | escape }}{% endif %}
+        <br>
+        {%- for part in course.hours -%}
+          {{ teaching.labels.formats[part.format][lang] | escape }} ({{ part.hours }} h){% unless forloop.last %} · {% endunless %}
+        {%- endfor -%}
+      </p>
+      <div class="teaching-course__description">{{ course.description[lang] | markdownify }}</div>
+      {%- if course.links and course.links.size > 0 %}
+      <ul class="teaching-course__links">
+        {%- for link in course.links %}
+        <li><a href="{{ link.url | relative_url | escape }}">[{{ link.label[lang] | escape }}]</a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </section>
+    {%- endfor %}
+  </div>
+</section>
+{%- endfor %}

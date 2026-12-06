@@ -1,0 +1,280 @@
+# Shared teaching history; hours are actual teaching hours, not HETD.
+# Add courses to the relevant year. Optional links: [{label: {en: ..., fr: ...}, url: ...}].
+labels:
+  formats:
+    lecture:
+      en: Lectures
+      fr: CM
+    tutorial:
+      en: Tutorials
+      fr: TD
+    computer:
+      en: Computer lab sessions
+      fr: Séances sur ordinateur
+    lab:
+      en: Practical sessions
+      fr: TP
+    project:
+      en: Project supervision
+      fr: Encadrement de projet
+    lecture_tutorial:
+      en: Lectures/tutorials
+      fr: CM/TD
+  taught_in_english:
+    en: Taught in English
+    fr: Enseignement en anglais
+sections:
+- year: 2026–2027
+  title:
+    en: Teaching and research fellow (ATER) — Automatic control
+    fr: ATER en automatique
+  discipline:
+    en: Automatic control · CNU section 61
+    fr: Automatique · Section CNU 61
+  institution:
+    en: Ense3, Grenoble INP, Université Grenoble Alpes, France
+    fr: Ense3, Grenoble INP, Université Grenoble Alpes, France
+  note:
+    en: Only first-semester courses are listed; my teaching assignment for the academic
+      year is ongoing.
+    fr: Seuls les enseignements du premier semestre sont présentés ; mon service pour cette
+      année universitaire est en cours.
+  courses:
+  - title:
+      en: Design and control of dynamic systems (DCDS)
+      fr: Design and control of dynamic systems (DCDS)
+    level:
+      en: Eng2 / M1
+      fr: 2A / M1
+    hours:
+    - format: lecture
+      hours: 18
+    - format: computer
+      hours: 10
+    description:
+      en: >-
+        I designed this course, which I teach in English. It introduces dynamical system
+        modeling, state-space and transfer-function representations of linear time-invariant
+        systems, time responses, stability and linearization. We cover controllability,
+        observability, minimal realizations, stabilizability and detectability, classical
+        feedback controllers (including PID), state feedback and Luenberger observers.
+        The course also introduces discrete-time systems, linear quadratic regulation (LQR)
+        and Kalman filtering.
+      fr: >-
+        J’ai conçu ce cours, que je dispense en anglais. Il introduit la modélisation des
+        systèmes dynamiques, les représentations d’état et les fonctions de transfert des
+        systèmes linéaires invariants dans le temps, les réponses temporelles, la stabilité
+        et la linéarisation. Nous abordons la commandabilité, l’observabilité, les réalisations
+        minimales, la stabilisabilité et la détectabilité, les correcteurs classiques (dont
+        le PID), la commande par retour d’état et les observateurs de Luenberger. Le cours
+        introduit également les systèmes à temps discret, la commande linéaire quadratique
+        (LQR) et le filtrage de Kalman.
+    language: en
+  - title:
+      en: Computational tools and optimization
+      fr: Outils informatiques et optimisation
+    level:
+      en: Eng2 / M1
+      fr: 2A / M1
+    hours:
+    - format: computer
+      hours: 16
+    description:
+      en: >-
+        Computer labs in MATLAB: visualization of multivariable functions and phase portraits,
+        curve fitting using different error norms (L∞, L1 and L2), linear programming,
+        and direct single-shooting methods for constrained optimal control. The final session
+        covers nonlinear dynamical model identification by least squares and recursive
+        least squares for time-varying parameters.
+      fr: >-
+        Séances sur MATLAB : visualisation de fonctions de plusieurs variables et de portraits
+        de phase, ajustement de courbes selon différentes normes (L∞, L1 et L2), programmation
+        linéaire et résolution de problèmes de commande optimale sous contraintes par méthode
+        de tir simple direct. La dernière séance porte sur l’identification de modèles
+        dynamiques non linéaires par moindres carrés et l’estimation de paramètres variables
+        dans le temps par moindres carrés récursifs.
+  - title:
+      en: Automatic control — Laboratory sessions
+      fr: Automatique — Travaux pratiques
+    level:
+      en: Eng1 / L3
+      fr: 1A / L3
+    hours:
+    - format: lab
+      hours: 24
+    description:
+      en: >-
+        Experimental work on flow regulation, a DC motor and an inverted pendulum on a
+        cart. Students identify transfer functions from open-loop measurements around an
+        operating point, design and tune PID controllers, and evaluate closed-loop performance
+        on physical systems.
+      fr: >-
+        Travaux pratiques sur la régulation de débit, le moteur à courant continu et le
+        pendule inversé sur chariot. Les étudiants identifient les fonctions de transfert
+        à partir de mesures en boucle ouverte autour d’un point de fonctionnement, règlent
+        des correcteurs PID et analysent les performances en boucle fermée sur les maquettes.
+  - title:
+      en: Automatic control — Laboratory sessions
+      fr: Automatique — Travaux pratiques
+    level:
+      en: Eng2 / M1
+      fr: 2A / M1
+    hours:
+    - format: lab
+      hours: 16
+    description:
+      en: >-
+        Two experiments: temperature regulation of an air-heating process and water-level
+        regulation in a three-tank system. The first involves discrete PID design with
+        and without pole cancellation, RST methods, sampled-data simulation and Arduino
+        implementation. The second covers nonlinear modeling, linearization, Luenberger
+        observer design and measured- and estimated-state feedback with integral action.
+        Students validate their controllers in MATLAB/Simulink and on the physical systems.
+      fr: >-
+        Deux TP : régulation de température d’un aérotherme et régulation du niveau d’eau
+        d’un système à trois bacs. Le premier porte sur la synthèse de correcteurs PID
+        numériques avec et sans compensation de pôles, les méthodes RST, la simulation
+        de systèmes échantillonnés et l’implantation sur Arduino. Le second aborde la modélisation
+        non linéaire, la linéarisation, la synthèse d’un observateur de Luenberger et la
+        commande par retour d’état mesuré et estimé avec action intégrale. Les étudiants
+        valident leurs commandes sous MATLAB/Simulink et sur les maquettes.
+  - title:
+      en: Core project in automatic control
+      fr: Projet socle automatique
+    level:
+      en: Eng1 / L3
+      fr: 1A / L3
+    hours:
+    - format: project
+      hours: 20
+    description:
+      en: >-
+        Supervision of a group project on longitudinal control of automated vehicles. Students
+        model and linearize vehicle dynamics, design proportional and PID speed controllers
+        with feedforward compensation of road slope, and assess stability margins and robustness
+        across operating points and under imperfect disturbance compensation. The project
+        concludes with realistic MATLAB/Simulink simulation, a presentation and code review.
+      fr: >-
+        Encadrement d’un projet en groupe sur la commande longitudinale de véhicules automatisés.
+        Les étudiants modélisent et linéarisent la dynamique du véhicule, conçoivent des
+        correcteurs proportionnels et PID pour la régulation de vitesse avec compensation
+        anticipative de la pente, puis étudient les marges de stabilité et la robustesse
+        à différents points de fonctionnement et en cas de compensation imparfaite des
+        perturbations. Le projet se termine par une simulation réaliste sous MATLAB/Simulink,
+        une présentation et une revue de code.
+- year: 2025–2026
+  title:
+    en: Teaching and research fellow (ATER) — Computer science
+    fr: ATER en informatique
+  discipline:
+    en: Computer science · CNU section 27
+    fr: Informatique · Section CNU 27
+  institution:
+    en: Faculté d’Économie de Grenoble (FEG), Université Grenoble Alpes, France
+    fr: Faculté d’Économie de Grenoble (FEG), Université Grenoble Alpes, France
+  courses:
+  - title:
+      en: Advanced digital skills
+      fr: Compétences numériques avancées
+    level:
+      en: L2
+      fr: L2
+    hours:
+    - format: computer
+      hours: 168
+    description:
+      en: >-
+        Computer literacy for economics students: advanced formatting and structuring of
+        composite documents with LibreOffice Writer, digital image fundamentals (resolution
+        and sampling), and spreadsheet fundamentals with LibreOffice Calc, including relative,
+        absolute and mixed cell references, conditional and lookup functions.
+      fr: >-
+        Compétences numériques pour les étudiants en économie : structuration et mise en
+        forme avancée de documents composites sous LibreOffice Writer, notions de traitement
+        d’images numériques (résolution, échantillonnage) et utilisation de LibreOffice
+        Calc (références relatives, absolues et mixtes, fonctions conditionnelles et de
+        recherche).
+  - title:
+      en: Advanced spreadsheet techniques
+      fr: Pratiques avancées des tableurs
+    level:
+      en: L3
+      fr: L3
+    hours:
+    - format: computer
+      hours: 24
+    description:
+      en: >-
+        Advanced use of Microsoft Excel: cell references, conditional and lookup functions,
+        pivot tables, trendlines, random number generation and frequencies, date and time
+        functions, and advanced numerical and text-processing functions.
+      fr: >-
+        Utilisation avancée de Microsoft Excel : références de cellules, fonctions conditionnelles
+        et de recherche, tableaux croisés dynamiques, courbes de tendance, génération de
+        nombres aléatoires et fréquences, fonctions de date et d’heure, fonctions avancées
+        de calcul et de traitement de texte.
+- year: 2022–2024
+  title:
+    en: Teaching during my PhD contract (vacataire)
+    fr: Enseignements en tant que vacataire
+  institution:
+    en: Département Licence Sciences et Technologies (DLST), Université Grenoble Alpes,
+      France
+    fr: Département Licence Sciences et Technologies (DLST), Université Grenoble Alpes,
+      France
+  courses:
+  - title:
+      en: Introduction to scientific computing (MAP101)
+      fr: Introduction aux calculs scientifiques (MAP101)
+    level:
+      en: L1 — Computer science
+      fr: L1 — Informatique
+    hours:
+    - format: tutorial
+      hours: 6
+    - format: computer
+      hours: 18
+    description:
+      en: >-
+        Numerical root-finding using Newton’s method, piecewise linear, quadratic and cubic
+        interpolation, numerical quadrature, and introductory numerical schemes for first-
+        and second-order linear ordinary differential equations.
+      fr: >-
+        Résolution numérique d’équations par la méthode de Newton, interpolation linéaire,
+        quadratique et cubique par morceaux, intégration numérique par quadrature et schémas
+        numériques élémentaires pour les équations différentielles ordinaires linéaires
+        d’ordres 1 et 2.
+  - title:
+      en: Applied mathematics — Image processing (MAP201)
+      fr: Mathématiques appliquées — Traitement d’images (MAP201)
+    level:
+      en: L1 — Computer science
+      fr: L1 — Informatique
+    hours:
+    - format: computer
+      hours: 18
+    description:
+      en: >-
+        Creation and manipulation of bitmap images, transformations and masks, histogram-based
+        correction, filtering, convolution and edge detection.
+      fr: >-
+        Création et modification d’images matricielles, transformations et application
+        de masques, correction par histogramme, filtrage, convolution et détection de contours.
+  - title:
+      en: Fundamental mathematical tools (MAT103)
+      fr: Outils mathématiques fondamentaux (MAT103)
+    level:
+      en: L1 — Life sciences
+      fr: L1 — Sciences de la vie
+    hours:
+    - format: lecture_tutorial
+      hours: 16
+    description:
+      en: >-
+        Elementary mathematical logic and quantifiers, functions and their domains, limits,
+        differentiation, integration, and an introduction to linear ordinary differential
+        equations.
+      fr: >-
+        Notions de logique et de quantification, fonctions et domaines de définition, limites,
+        dérivation, intégration et introduction aux équations différentielles ordinaires
+        linéaires.
